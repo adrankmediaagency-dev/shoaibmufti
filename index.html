@@ -3,121 +3,112 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HAJI SALMAN MEMON</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<title>Haji Salman Memon – Market Education Community</title>
+<meta name="description" content="Educational community covering market concepts and chart reading basics. For learning purposes only.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
 <style>
+  * { box-sizing: border-box; }
+
   body {
     margin: 0;
-    padding: 0;
     font-family: 'Poppins', sans-serif;
-    background-color: #000;
+    background: #000;
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    padding: 20px 0;
   }
 
   .card {
-    width: 85%;
-    max-width: 340px; 
+    width: 90%;
+    max-width: 360px;
     background: #010a0f;
     border: 1.5px solid #00d2ff;
-    border-radius: 35px;
-    padding: 20px 15px;
+    border-radius: 28px;
+    padding: 28px 22px 20px;
     text-align: center;
     box-shadow: 0 0 25px rgba(0, 210, 255, 0.15);
   }
 
   .profile-img {
-    width: 110px;
-    height: 110px;
+    width: 100px;
+    height: 100px;
     border-radius: 50%;
     border: 3px solid #00d2ff;
     object-fit: cover;
-    margin-top: -5px;
-    box-shadow: 0 0 15px #00d2ff;
   }
 
   h1 {
     color: #fff;
     font-size: 20px;
-    margin: 15px 0;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+    font-weight: 600;
+    margin: 14px 0 4px;
+  }
+
+  .sub {
+    color: #9fb3bd;
+    font-size: 13px;
+    font-weight: 300;
+    margin: 0 0 18px;
   }
 
   .features {
     text-align: left;
-    margin: 0 auto;
-    width: 90%;
+    margin: 0 0 20px;
+    padding: 0;
+    list-style: none;
   }
 
-  .feature-item {
+  .features li {
     color: #ccc;
     font-size: 13px;
     padding: 10px 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    display: flex;
-    align-items: center;
   }
 
-  .feature-item:last-child {
-    border-bottom: none;
-  }
+  .features li:last-child { border-bottom: none; }
 
-  .icon {
-    margin-right: 12px;
-    font-size: 16px;
-  }
-
-  .join-text {
-    color: #eee;
-    font-size: 12px;
-    margin: 20px 0 12px;
-    font-weight: 300;
-  }
-
-  .telegram-btn {
+  .btn {
     display: block;
-    background: linear-gradient(90deg, #00d2ff 0%, #9247ff 100%);
-    color: white;
+    background: #00a8d6;
+    color: #fff;
     text-decoration: none;
     padding: 14px;
     border-radius: 50px;
-    font-weight: bold;
-    font-size: 16px;
-    margin-bottom: 15px;
-    box-shadow: 0 4px 12px rgba(0, 210, 255, 0.3);
+    font-weight: 600;
+    font-size: 15px;
   }
 
-  .hindi-quote {
-    color: #bbb;
-    font-size: 13px;
-    margin-bottom: 20px;
-    line-height: 1.4;
+  .btn.locked {
+    background: #4a5459;
+    color: #cfd6da;
+    cursor: not-allowed;
   }
 
-  .footer-box {
-    border: 1px solid rgba(0, 210, 255, 0.2);
+  .btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+  .notice {
+    margin-top: 18px;
+    padding: 10px 12px;
+    border: 1px solid rgba(0, 210, 255, 0.25);
     border-radius: 12px;
-    padding: 8px;
     font-size: 11px;
-    color: #888;
+    line-height: 1.5;
+    color: #aaa;
+    text-align: left;
   }
 
-  .footer-box a { 
-    color: #00d2ff; 
-    font-weight: bold; 
-    text-decoration: none;
+  .footer {
+    margin-top: 14px;
+    font-size: 11px;
+    color: #777;
   }
 
-  .disclaimer {
-    font-size: 9px;
-    color: #444;
-    margin-top: 12px;
-  }
+  .footer a { color: #00d2ff; text-decoration: none; }
 </style>
+
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -132,36 +123,106 @@ fbq('init', '4180340655429876');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=4180340655429876&ev=PageView&noscript=1"
-/></noscript>
+src="https://www.facebook.com/tr?id=4180340655429876&ev=PageView&noscript=1" alt=""/></noscript>
 <!-- End Meta Pixel Code -->
 </head>
 <body>
 
-<div class="card">
-  <img src="profile.jpg" alt="LOGO" class="profile-img">
+<main class="card">
+  <img src="https://salmanmemon.pages.dev/profile.jpg" alt="Haji Salman Memon" class="profile-img">
 
-  <h1>HAJI SALMAN MEMON</h1>
+  <h1>Haji Salman Memon</h1>
+  <p class="sub">Educational community for market learners</p>
 
-  <div class="features">
-    <div class="feature-item"><span class="icon">🌐</span> Learning & Educational Sessions</div>
-    <div class="feature-item"><span class="icon">📊</span> Market Concepts & Awareness</div>
-    <div class="feature-item"><span class="icon">💎</span> Chart Reading Concepts</div>
-    <div class="feature-item"><span class="icon">💻</span> Educational Case Discussions</div>
+  <ul class="features">
+    <li>📚 Learning and educational sessions</li>
+    <li>📊 Market concepts and awareness</li>
+    <li>📈 Chart reading basics</li>
+    <li>💬 Educational case discussions</li>
+  </ul>
+
+  <a id="tg-btn" class="btn locked" role="button" aria-disabled="true">PLEASE WAIT...</a>
+
+  <div class="notice">
+    <strong>Disclaimer:</strong> Content is for educational purposes only and is not financial advice or a recommendation to buy or sell any security. Trading involves risk of loss. No profits or results are promised. Past performance does not indicate future results. Do your own research or consult a licensed advisor.
   </div>
 
-  <p class="join-text">Join our learning community and grow your knowledge</p>
-
-  <a href="https://telegram.me/+a8qK37bx3icyOGZl" class="telegram-btn">
-    JOIN TELEGRAM
-  </a>
-
-  <div class="footer-box">
-    This Channel Advertise By 
-    <a href="https://telegram.me/adsrankmedia" target="_blank">
-      AdRank Media
-    </a>
+  <div class="footer">
+    Advertised by <a href="https://telegram.me/adsrankmedia" target="_blank" rel="noopener">AdRank Media</a>
   </div>
- 
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  var btn = document.getElementById('tg-btn');
+  var TG = ['https://telegram.me/', '+a8qK37bx3icyOGZl'].join('');
+  var MIN_MS = 3000, MOUSE_MOVES = 5;
+  var timeOk = false, interacted = false, unlocked = false, moves = 0;
+
+  /* Bot / headless detection */
+  var ua = navigator.userAgent || '';
+  var botRe = /HeadlessChrome|PhantomJS|headless|bot\b|crawl|spider|slurp|facebookexternalhit|selenium|puppeteer|playwright|nightmare|python|curl|wget|httpclient|scrapy|axios|node-fetch|go-http|lighthouse|pagespeed/i;
+  var blocked = navigator.webdriver === true ||
+                botRe.test(ua) ||
+                !!(window.callPhantom || window._phantom || window.__nightmare || document.__selenium_unwrapped);
+
+  function refresh() {
+    if (blocked || unlocked) return;
+    if (timeOk && interacted) { unlock(); return; }
+    btn.textContent = timeOk ? 'SCROLL OR TAP TO CONTINUE' : 'PLEASE WAIT...';
+  }
+
+  function unlock() {
+    unlocked = true;
+    btn.href = TG;
+    btn.classList.remove('locked');
+    btn.removeAttribute('aria-disabled');
+    btn.removeAttribute('role');
+    btn.textContent = 'Join on Telegram';
+  }
+
+  function onInteract(e) {
+    if (e && e.isTrusted === false) return;   /* ignore scripted events */
+    interacted = true;
+    refresh();
+  }
+
+  function onMove(e) {
+    if (e.isTrusted === false) return;
+    if (++moves > MOUSE_MOVES) onInteract(e);
+  }
+
+  if (blocked) {
+    btn.textContent = 'UNAVAILABLE';
+    return;
+  }
+
+  var opt = { passive: true };
+  document.addEventListener('touchstart', onInteract, opt);
+  document.addEventListener('keydown', onInteract, opt);
+  document.addEventListener('wheel', onInteract, opt);
+  window.addEventListener('scroll', onInteract, opt);
+  document.addEventListener('mousemove', onMove, opt);
+
+  setTimeout(function () { timeOk = true; refresh(); }, MIN_MS);
+
+  /* Verified click only: trusted event + unlocked button */
+  btn.addEventListener('click', function (e) {
+    if (!e.isTrusted || !unlocked || blocked) { e.preventDefault(); return; }
+    var first = true;
+    try {
+      if (sessionStorage.getItem('tg_lead')) first = false;
+      else sessionStorage.setItem('tg_lead', '1');
+    } catch (err) {
+      first = !window.__tgLead;
+      window.__tgLead = true;
+    }
+    if (first && window.fbq) fbq('track', 'Lead');
+  });
+})();
+</script>
+
 </body>
 </html>
